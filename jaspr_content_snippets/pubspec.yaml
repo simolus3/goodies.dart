@@ -13,7 +13,7 @@ topics:
   - build
 
 dependencies:
-  _fe_analyzer_shared: ^110.0.0
+  _fe_analyzer_shared: ^112.0.0
   analyzer: ^14.6.0
   analyzer_plugin: ^0.14.0
   build: '>=4.0.0 <6.0.0'
@@ -26,7 +26,7 @@ dependencies:
   meta: ^1.17.0
   path: ^1.9.1
   source_span: ^1.10.1
-  sqlparser: ^0.45.0
+  sqlparser: ^0.46.0
   universal_web: ^1.1.1
   yaml: ^3.1.3
 
